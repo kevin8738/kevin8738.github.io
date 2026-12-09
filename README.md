@@ -1,2 +1,20 @@
-# kevin8738.github.io
-Academic homepage of Jungmin Lee — AI research, publications, and experience.
+# Jungmin Lee — Academic Website
+
+이정민의 연구자용 홈페이지입니다. GitHub Pages에서 공개합니다.
+
+## 파일
+
+- `index.html`에 학력, 실적, 타임라인과 상세 내용을 작성합니다.
+- `styles.css`에서 글꼴, 여백과 화면 크기별 배치를 조정합니다.
+- `assets/`에는 홈페이지가 사용하는 프로필·발표·수상 사진과 연구 그림이 있습니다.
+- `.nojekyll`은 정적 파일을 그대로 배포하도록 지정합니다.
+
+## 업데이트
+
+`index.html`의 해당 항목과 연결된 원문·발표 링크를 수정한 뒤 `main` 브랜치에 저장하면 GitHub Pages에 반영됩니다. 새로운 논문이나 수상 내역을 추가할 때는 첫 화면의 실적 숫자와 타임라인도 함께 갱신합니다.
+
+첫 화면의 학술대회 논문 4편에는 제1저자 논문 3편이 포함됩니다. 학술대회 논문상 2건은 대회 수상 12건과 각각 집계합니다.
+
+## 공개 주소
+
+https://kevin8738.github.io/
