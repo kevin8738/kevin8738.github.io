@@ -195,12 +195,28 @@ h1 {
   font-weight: 600;
 }
 
-.research-intro {
-  margin-top: 7px;
+.research-interests {
+  margin-top: 14px;
   max-width: 540px;
-  font-size: 1rem;
-  line-height: 1.7;
-  word-break: keep-all;
+}
+
+.research-interests h2 {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.research-interests ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 0.938rem;
+  line-height: 1.65;
+}
+
+.research-interests li + li {
+  margin-top: 2px;
 }
 
 .contacts {
@@ -785,8 +801,8 @@ figcaption {
     margin-top: 10px;
   }
 
-  .research-intro {
-    margin-top: 5px;
+  .research-interests {
+    margin-top: 10px;
   }
 
   .contacts {
