@@ -6,6 +6,9 @@
   <title>Jungmin Lee | AI Research</title>
   <meta name="description" content="울산대학교 AI융합전공 이정민의 연구, 학술대회 논문, 수상 및 프로젝트. 선택적 검색과 개인화 추천을 연구합니다.">
   <link rel="canonical" href="https://kevin8738.github.io/">
+  <link rel="alternate" hreflang="ko" href="https://kevin8738.github.io/">
+  <link rel="alternate" hreflang="en" href="https://kevin8738.github.io/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://kevin8738.github.io/">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,12 +16,18 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="#overview">Jungmin Lee</a>
-      <nav class="site-nav" aria-label="주요 메뉴">
-        <a href="#timeline">타임라인</a>
-        <a href="#research">연구</a>
-        <a href="#awards">수상</a>
-        <a href="#projects">활동</a>
-      </nav>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="주요 메뉴">
+          <a href="#timeline">타임라인</a>
+          <a href="#research">연구</a>
+          <a href="#awards">수상</a>
+          <a href="#projects">활동</a>
+        </nav>
+        <nav class="language-switch" aria-label="언어 선택">
+          <a href="index.html" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+          <a href="en.html" lang="en" hreflang="en">EN</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -44,34 +53,28 @@
       <details id="ulsan-education" class="entry">
         <summary>
           <span class="entry-title">울산대학교 AI융합전공</span>
-          <span class="entry-meta">2021.03–2027.02 졸업 예정 · 학사과정</span>
-          <span class="gpa"><strong>4.29</strong> / 4.50 <small>2026.11 CV 기준</small></span>
+          <span class="education-points"><span>학사과정 · 2021.03–2027.02 졸업 예정</span></span>
+          <span class="gpa"><strong>4.29</strong> / 4.50</span>
         </summary>
         <div class="details-body">
-        <div class="detail-section">
-          <h3>학력</h3>
-          <p>2021년 3월 울산대학교 AI융합전공에 입학했으며, 2027년 2월 졸업 예정입니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>교과</h3>
-          <p>딥러닝, 정보이론, 빅데이터분석을 이수했습니다.</p>
-        </div>
+        <ul class="education-list">
+          <li>전공: AI융합</li>
+          <li>입학: 2021년 3월 · 졸업 예정: 2027년 2월</li>
+          <li>주요 이수 과목: 딥러닝, 정보이론, 빅데이터분석</li>
+        </ul>
         </div>
       </details>
       <details id="dia-lab" class="entry">
         <summary>
           <span class="entry-title">DIA Lab · 학부연구생</span>
-          <span class="entry-meta">울산대학교 · 2025.02–현재 · 지도교수 안대한</span>
+          <span class="education-points"><span>울산대학교 · 2025.02–현재</span><span>지도교수: 안대한</span></span>
         </summary>
         <div class="details-body">
-        <div class="detail-section">
-          <h3>연구</h3>
-          <p>검색 전 질문과 답변으로 외부 검색의 유용성을 예측하는 프레임워크를 설계·구현했습니다. LLM의 영화 후보와 협업필터링을 결합한 모델 및 U-VAE의 추천 성능도 평가했습니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>활동</h3>
-          <p>임베딩·검색 증강 생성·에이전트를 다루는 논문 세미나에 참여하고 관련 연구를 발표했습니다.</p>
-        </div>
+        <ul class="education-list">
+          <li>선택적 검색: 질문·답변 기반 검색 유용성 예측 프레임워크 설계·구현</li>
+          <li>개인화 추천: LLM·협업필터링 결합 모델 및 U-VAE 성능 평가</li>
+          <li>논문 세미나: 임베딩, 검색 증강 생성, 에이전트 연구 발표</li>
+        </ul>
         </div>
       </details>
         </div>
@@ -100,8 +103,8 @@
       <div class="section-heading"><h2 id="research-heading">학술대회 발표 논문</h2><span class="section-note">논문집 게재 4편</span></div>
       <details id="selective-rag" class="entry">
         <summary>
-          <span class="entry-title" lang="en">Retrieval Usefulness Prediction for Black-Box Selective RAG</span>
-          <span class="entry-meta">ICFICE 2026 · 제1저자 · 포스터 · Best Paper Award</span>
+          <span class="paper-heading"><span class="entry-title" lang="en">Retrieval Usefulness Prediction for Black-Box Selective RAG</span><span class="paper-award" lang="en">Best Paper Award</span></span>
+          <span class="entry-meta">ICFICE 2026 · 제1저자 · 포스터</span>
           <span class="tldr"><span class="tldr-label">TL;DR</span>질문과 모델이 스스로 낸 답만으로 검색이 유용할지를 판단해, SQuAD에서 모든 질문을 검색할 때보다 정답 일치율과 비용을 고려한 점수를 높였습니다.</span>
         </summary>
         <div class="details-body">
@@ -209,8 +212,8 @@
       </details>
       <details id="llm-cf" class="entry">
         <summary>
-          <span class="entry-title" lang="ko">LLM과 협업필터링 모델을 활용한 개인 맞춤형 추천</span>
-          <span class="entry-meta">한국정보통신학회 춘계 2025 · 제1저자 · 포스터 · 학생우수논문상</span>
+          <span class="paper-heading"><span class="entry-title" lang="ko">LLM과 협업필터링 모델을 활용한 개인 맞춤형 추천</span><span class="paper-award">학생우수논문상</span></span>
+          <span class="entry-meta">한국정보통신학회 춘계 2025 · 제1저자 · 포스터</span>
           <span class="tldr"><span class="tldr-label">TL;DR</span>LLM이 만든 영화 후보를 비슷한 취향을 가진 이용자의 평가 기록으로 보정해, LLM 단독 추천보다 상위 20개 재현율을 21.8% 높였습니다.</span>
         </summary>
         <div class="details-body">
@@ -240,11 +243,11 @@
       <details id="vanor" class="entry">
         <summary>
           <span class="entry-title" lang="en">VANOR: Volatility-Adjusted Allocation from LLM News Odds Ratios</span>
-          <span class="entry-meta">진행 중 · 원고 초안 v3 · 제1저자</span>
+          <span class="entry-meta">진행 중 · 제1저자</span>
           <span class="tldr"><span class="tldr-label">TL;DR</span>미국 증시 개장 전 뉴스에서 종목별 기대수익률을 추정하고, 위험과 거래비용을 반영해 투자 비중을 정하는 방법을 연구합니다.</span>
         </summary>
         <div class="details-body">
-        <p class="byline">Jungmin Lee, Daehan Ahn. 이정민 제1저자, 안대한 교신저자. 2026년 11월 원고 초안 v3.</p>
+        <p class="byline">Jungmin Lee, Daehan Ahn. 이정민 제1저자, 안대한 교신저자. 2026년 11월.</p>
         <div class="detail-section">
           <h3>연구 질문</h3>
           <p>LLM이 두 뉴스를 모두 긍정으로 읽었더라도 예상 수익과 변동성은 다를 수 있습니다. 뉴스의 어조에서 주가가 움직일 방향과 폭을 추정해, 어느 종목에 얼마를 배분할지 결정하고자 했습니다.</p>
@@ -254,17 +257,17 @@
           <p>추가 학습 없이 Llama-2-7B-Chat의 긍정·부정 응답 로그확률 차이를 종목·거래일별로 집계합니다. 수익률이 확정된 과거 거래만 사용해 매주 등위회귀로 뉴스 점수를 보정합니다. 기대수익률을 추정 분산으로 나눠 비중을 정하고, 예상 수익의 절댓값이 왕복 거래비용 0.1%를 넘어야 거래합니다.</p>
         </div>
         <div class="detail-section">
-          <h3>초안의 실험</h3>
+          <h3>실험</h3>
           <p>2022년 10월부터 2023년 12월까지 미국 증시 313거래일, 선별 전 장전 뉴스 제목–기업 쌍 109,118건을 사용했습니다. 전체 대상 종목을 합친 과거자료 실험에서 왕복비용 0.1%를 적용한 연율화 샤프지수는 3.97, 최대낙폭은 21.9%였습니다.</p>
         </div>
         <div class="detail-section">
           <h3>해석 범위</h3>
-          <p>초안에서 평가 기간 첫 10개월이 Llama-2-Chat의 튜닝 자료 기간과 겹쳤고, 이후 5개월에는 뉴스 어조 기반 전략의 성과가 약해졌습니다. 공매도 차입 비용과 시장 충격은 후속 검증 과제입니다.</p>
+          <p>평가 기간 첫 10개월이 Llama-2-Chat의 튜닝 자료 기간과 겹쳤고, 이후 5개월에는 뉴스 어조 기반 전략의 성과가 약해졌습니다. 공매도 차입 비용과 시장 충격은 후속 검증 과제입니다.</p>
         </div>
         <div class="figures">
           <figure>
-            <img src="assets/vanor-000.png" alt="VANOR 초안 그림 1. 뉴스 점수를 기대수익률로 보정하고 투자 비중을 결정하는 과정" loading="lazy">
-            <figcaption>VANOR 초안 그림 1. 뉴스 점수를 기대수익률로 보정하고 투자 비중을 결정하는 과정</figcaption>
+            <img src="assets/vanor-000.png" alt="VANOR 그림 1. 뉴스 점수를 기대수익률로 보정하고 투자 비중을 결정하는 과정" loading="lazy">
+            <figcaption>VANOR 그림 1. 뉴스 점수를 기대수익률로 보정하고 투자 비중을 결정하는 과정</figcaption>
           </figure>
         </div>
         </div>
@@ -604,40 +607,9 @@
 
     <section id="projects" class="section" aria-labelledby="projects-heading">
       <div class="section-heading"><h2 id="projects-heading">프로젝트와 활동</h2><span class="section-note">개발 · 교육 · 커뮤니티</span></div>
-      <details id="cargo-concierge" class="entry">
-        <summary>
-          <span class="entry-title">VIP 조수석 · Cargo Concierge</span>
-          <span class="entry-meta">2026.11 · 개인 개발 · Pleos Connect</span>
-          <span class="tldr"><span class="tldr-label">TL;DR</span>케이크처럼 조심히 옮겨야 하는 짐을 고르면 주행 중 알림부터 도착 후 차량 설정 복원까지 이어 주는 앱입니다.</span>
-        </summary>
-        <div class="details-body">
-        <div class="detail-section">
-          <h3>사용 장면</h3>
-          <p>정차한 차량에서 운전자가 조수석에 실은 짐을 선택합니다. 케이크를 고르면 이동 중에는 짐이 쏠릴 수 있는 상황을 알리고, 도착하면 물건을 챙기도록 안내합니다. 지원되는 차량 설정은 이전 상태를 확인해 조건에 맞을 때 복원합니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>구현과 검증</h3>
-          <p>현대자동차그룹 차량용 앱 개발 공모전 대학·대학원생 부문에 개인 개발한 APK를 제출했습니다. 공식 에뮬레이터에서 설정 조회와 복원까지의 흐름을 확인하고 약 79초 분량의 영상을 기록했습니다. 공개 3D 시뮬레이션에서는 모의 주행 입력으로 동작을 체험할 수 있습니다.</p>
-        </div>
-        <div class="source-links">
-          <a href="https://vip-seat-cargo-concierge.ivory-haven-1059.chatgpt.site">3D 주행 시뮬레이션</a>
-          <a href="https://appdevchallenge.auto-hmg.io/guide/overview">현대자동차그룹 공모전 안내</a>
-        </div>
-        <div class="figures multiple">
-          <figure>
-            <img src="assets/cargo-driving.jpg" alt="공식 에뮬레이터에서 케이크 운반 기준을 넘는 모의 입력을 주었을 때 표시되는 주행 알림" loading="lazy">
-            <figcaption>공식 에뮬레이터에서 케이크 운반 기준을 넘는 모의 입력을 주었을 때 표시되는 주행 알림</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/cargo-arrival.jpg" alt="차량이 정차한 뒤 운반한 물건을 확인하고 이전 설정 복원으로 이어지는 화면" loading="lazy">
-            <figcaption>차량이 정차한 뒤 운반한 물건을 확인하고 이전 설정 복원으로 이어지는 화면</figcaption>
-          </figure>
-        </div>
-        </div>
-      </details>
       <details id="planew" class="entry">
         <summary>
-          <span class="entry-title">플래뉴</span>
+          <span class="entry-title">Planew · 플래뉴</span>
           <span class="entry-meta">2026 · 학습 계획 프로토타입 · React / TypeScript</span>
           <span class="tldr"><span class="tldr-label">TL;DR</span>공부를 못한 날에도 이미 푼 페이지는 남겨 두고, 남은 시험 범위만 공부 가능한 시간에 맞춰 다시 배치합니다.</span>
         </summary>
@@ -678,112 +650,9 @@
         </div>
         </div>
       </details>
-      <details id="dia-agent-hackathon" class="entry">
-        <summary>
-          <span class="entry-title">대구·울산·경북 대학 × Upstage AI Agent 해커톤</span>
-          <span class="entry-meta">2025.11 · Team DIA · n8n 워크플로 개발</span>
-          <span class="tldr"><span class="tldr-label">TL;DR</span>Team DIA에서 n8n으로 AI 에이전트의 작업 단계를 연결하는 워크플로를 개발했습니다.</span>
-        </summary>
-        <div class="details-body">
-        <div class="detail-section">
-          <h3>대회 과제</h3>
-          <p>대구·울산·경북 대학과 Upstage가 함께 연 해커톤의 과제는 팀별로 n8n을 활용해 AI 에이전트 프로토타입을 만드는 것이었습니다. 2025년 11월 21일 경북대학교에서 최종 발표가 열렸습니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>담당 역할</h3>
-          <p>Team DIA의 워크플로 개발자로 참가해 에이전트가 수행할 작업의 흐름을 n8n에서 구성했습니다.</p>
-        </div>
-        <div class="source-links">
-          <a href="https://mese.daegu.ac.kr/article/table_01/detail/166828?pageIndex=2">대학 사업단 과제 안내</a>
-          <a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">개인 활동 기록</a>
-        </div>
-        </div>
-      </details>
-      <details id="endorphin-games" class="entry">
-        <summary>
-          <span class="entry-title">엔돌핀커넥트 게임 추천 시스템</span>
-          <span class="entry-meta">2024.09–2025.03 · 엔돌핀커넥트 · 추천시스템 개발</span>
-          <span class="tldr"><span class="tldr-label">TL;DR</span>엔돌핀커넥트와 게임 추천시스템을 개발하며 텍스트를 이산 코드로 바꾸는 순차추천 모델 VQ-Rec을 활용했습니다.</span>
-        </summary>
-        <div class="details-body">
-        <div class="detail-section">
-          <h3>개발 주제</h3>
-          <p>2024년 9월부터 2025년 3월까지 게임 회사를 대상으로 추천시스템 개발에 참여했습니다. 프로젝트에 적용한 모델은 VQ-Rec입니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>사용한 방법</h3>
-          <p>VQ-Rec은 아이템 설명을 벡터로 인코딩한 뒤 이산 코드로 변환합니다. 각 코드에 해당하는 임베딩으로 아이템을 표현하고, 사용자가 이용한 아이템의 순서를 바탕으로 다음 아이템을 추천합니다.</p>
-        </div>
-        <div class="source-links">
-          <a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">개인 프로젝트 기록</a>
-          <a href="https://doi.org/10.1145/3543507.3583434">VQ-Rec 원 논문</a>
-        </div>
-        </div>
-      </details>
-      <details id="today-movie" class="entry">
-        <summary>
-          <span class="entry-title">오영추 · 오늘 영화 추천</span>
-          <span class="entry-meta">2024.09–12 · DeepInt · 프로젝트 팀장</span>
-          <span class="tldr"><span class="tldr-label">TL;DR</span>울산대학교 AI 학술동아리 DeepInt에서 한 학기 동안 영화 추천시스템 개발팀을 이끌었습니다.</span>
-        </summary>
-        <div class="details-body">
-        <div class="detail-section">
-          <h3>프로젝트</h3>
-          <p>‘오늘 영화 추천’은 DeepInt에서 2024년 9월부터 12월까지 진행한 영화 추천 프로젝트입니다. 팀장으로 개발에 참여했습니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>관련 연구</h3>
-          <p>이후 영화 추천을 주제로 LLM과 협업필터링을 결합한 개인화 추천 연구를 진행해 2025년 한국정보통신학회 춘계학술대회에서 발표했습니다. 해당 연구의 모델과 실험 결과는 아래 논문에서 볼 수 있습니다.</p>
-        </div>
-        <div class="source-links">
-          <a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">프로젝트 활동 기록</a>
-          <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12304016">관련 영화 추천 연구 · DBpia</a>
-        </div>
-        </div>
-      </details>
-      <details id="umc-moe" class="entry">
-        <summary>
-          <span class="entry-title">UMC MOE</span>
-          <span class="entry-meta">2024.07–08 · UMC · 백엔드 파트장</span>
-          <span class="tldr"><span class="tldr-label">TL;DR</span>전시·팝업스토어를 찾고 관람 기록을 남기는 MOE 서비스의 백엔드 개발 파트를 이끌었습니다.</span>
-        </summary>
-        <div class="details-body">
-        <div class="detail-section">
-          <h3>서비스</h3>
-          <p>사용자가 전시와 팝업스토어를 최신순·인기순으로 둘러보고 지역을 선택하거나 검색해 행사 정보를 찾는 서비스입니다. 관람 후에는 사진과 기록을 작성하고 다른 사용자를 팔로우할 수 있습니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>담당과 구현</h3>
-          <p>2024년 여름 UMC 프로젝트의 백엔드 파트장을 맡았습니다. 팀 서버는 Java·Spring 기반으로 행사와 사용자 기록을 구분하고, 행사 조회·검색, 사진 기록, 팔로우 기능을 API로 제공합니다.</p>
-        </div>
-        <div class="source-links">
-          <a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">개인 프로젝트 기록</a>
-        </div>
-        </div>
-      </details>
-      <details id="startup-program" class="entry">
-        <summary>
-          <span class="entry-title">모두의 창업 2기</span>
-          <span class="entry-meta">2026 · 중소벤처기업부 · 1라운드 선정</span>
-          <span class="tldr"><span class="tldr-label">TL;DR</span>전국 약 9만 3천 명이 지원한 ‘모두의 창업’ 2기에서 1라운드 진출자로 선정됐습니다.</span>
-        </summary>
-        <div class="details-body">
-        <div class="detail-section">
-          <h3>선발 규모</h3>
-          <p>중소벤처기업부는 2차 모집에서 약 9만 3천 명 중 1만 명을 1라운드 진출자로 선발했습니다. 전체 모집 경쟁률은 9.3대 1이며, 이 수치는 일반·기술 트랙과 로컬 트랙을 합한 규모입니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>참여 단계</h3>
-          <p>2기 1라운드 선정 후 창업활동자금의 사전승인 절차에 참여했습니다.</p>
-        </div>
-        <div class="source-links">
-          <a href="https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1071810&amp;cbIdx=86&amp;parentSeq=1071810">중소벤처기업부 1라운드 선발 발표</a>
-        </div>
-        </div>
-      </details>
       <details id="deepint-leadership" class="entry">
         <summary>
-          <span class="entry-title">DeepInt 부회장</span>
+          <span class="entry-title">DeepInt</span>
           <span class="entry-meta">2023.12–2025.12 · 울산대학교 AI 학술동아리 · 부회장</span>
           <span class="tldr"><span class="tldr-label">TL;DR</span>DeepInt 부회장으로 2년간 Python·머신러닝 스터디와 부원들의 프로젝트 발표를 운영했습니다.</span>
         </summary>
@@ -814,27 +683,6 @@
         </div>
         <div class="source-links">
           <a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">강의 과목·재직 기간</a>
-        </div>
-        </div>
-      </details>
-      <details id="lg-aimers" class="entry">
-        <summary>
-          <span class="entry-title">LG Aimers</span>
-          <span class="entry-meta">2024–2025 · LG Aimers 5기·6기 · 두 기수 팀장·수료</span>
-          <span class="tldr"><span class="tldr-label">TL;DR</span>두 기수에서 각각 팀장을 맡아 실시간 생산 품질 개선과 난임 환자 임신 성공 확률 예측 과제를 경험했습니다.</span>
-        </summary>
-        <div class="details-body">
-        <div class="detail-section">
-          <h3>5기 · 제조</h3>
-          <p>2024년 7–8월 ‘울산대 DeepInt’ 팀장을 맡았습니다. LG전자가 제시한 주제는 디지털 트윈 적용을 위한 실시간 생산 품질 개선이었습니다.</p>
-        </div>
-        <div class="detail-section">
-          <h3>6기 · 의료 데이터</h3>
-          <p>2025년 1–2월에는 ‘무거뒷고기’ 팀장으로 참여했습니다. LG화학이 제시한 과제는 난임 환자의 임신 성공 확률을 예측하는 것이었습니다. 두 기수 모두 교육을 수료했습니다.</p>
-        </div>
-        <div class="source-links">
-          <a href="https://www.lg.co.kr/media/release/30009">LG 기수별 과제 안내</a>
-          <a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">개인 수료·팀 활동 기록</a>
         </div>
         </div>
       </details>
