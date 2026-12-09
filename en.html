@@ -24,8 +24,8 @@
           <a href="#projects">Activities</a>
         </nav>
         <nav class="language-switch" aria-label="Language">
-          <a href="index.html?v=20261209-3" lang="ko" hreflang="ko">한국어</a>
-          <a href="en.html?v=20261209-3" lang="en" hreflang="en" aria-current="page">EN</a>
+          <a href="index.html?v=20261209-4" lang="ko" hreflang="ko">한국어</a>
+          <a href="en.html?v=20261209-4" lang="en" hreflang="en" aria-current="page">EN</a>
         </nav>
       </div>
     </div>
@@ -101,13 +101,15 @@
     </section>
 
     <section id="timeline" class="section" aria-labelledby="timeline-heading">
-      <div class="section-heading"><h2 id="timeline-heading">Academic &amp; Research Timeline</h2><span class="section-note">2021–2027</span></div>
+      <div class="section-heading"><h2 id="timeline-heading">Academic &amp; Research Milestones</h2><span class="section-note">2021–present</span></div>
       <ol class="timeline">
-        <li><span class="year">2021</span><div class="event"><strong>Started AI Convergence at the University of Ulsan</strong><small>March · Began undergraduate studies</small></div></li>
-        <li><span class="year">2023–24</span><div class="event"><strong>Student leadership and recommender-system development</strong><small>Dec 2023: became DeepInt vice president · 2024: game and movie recommendation projects</small></div></li>
-        <li><span class="year">2025</span><div class="event"><strong>Started undergraduate research and published my first conference paper</strong><small>February: joined DIA Lab · May: first-author paper and Outstanding Student Paper Award at KIICE Spring</small></div></li>
-        <li><span class="year">2026</span><div class="event"><strong>International conference presentations and broader research</strong><small>January: 2 ICEIC papers · July: first-author ICFICE paper and Best Paper Award<br>August: 2nd place in national AI-track finals · November: HCI Korea submission and LLM-based portfolio allocation research</small></div></li>
-        <li class="planned"><span class="year">2027<br>Planned</span><div class="event"><strong>Expected graduation from the University of Ulsan</strong><small>February · Bachelor's degree</small></div></li>
+        <li><span class="year">2021.03</span><div class="event"><strong>Started at the University of Ulsan</strong><small>AI Convergence · Bachelor's program</small></div></li>
+        <li><span class="year">2023.12</span><div class="event"><strong>Became Vice President of DeepInt</strong><small>AI academic club · Served through December 2025</small></div></li>
+        <li><span class="year">2025.02</span><div class="event"><strong>Joined DIA Lab as an Undergraduate Researcher</strong><small>University of Ulsan · Advisor: Daehan Ahn</small></div></li>
+        <li><span class="year">2025.05</span><div class="event"><strong>First-author paper at KIICE Spring</strong><small>LLM + Collaborative Filtering · Outstanding Student Paper Award</small></div></li>
+        <li><span class="year">2026.01</span><div class="event"><strong>ICEIC 2026</strong><small>2 papers · U-VAE oral presentation</small></div></li>
+        <li><span class="year">2026.07</span><div class="event"><strong>ICFICE 2026</strong><small>Selective RAG poster · Best Paper Award</small></div></li>
+        <li><span class="year">2026.11</span><div class="event"><strong>Submitted to HCI Korea 2027</strong><small>Question-driven LLM handoff system · Co-first author</small></div></li>
       </ol>
     </section>
 
@@ -120,7 +122,7 @@
           <span class="tldr"><span class="tldr-label">TL;DR</span>Predicting retrieval usefulness from a question and the model's own answers improved exact match and cost-aware utility over always retrieving on SQuAD.</span>
         </summary>
         <div class="details-body">
-          <p class="byline">Jung-min Lee, Min-sung Kim. Jungmin Lee: first author and poster presenter. 18th International Conference on Future Information &amp; Communication Engineering, Sapporo, Japan. July 9, 2026, session AI-C, AI-27. Proceedings, vol. 17, no. 1, pp. 174–177.</p>
+          <p class="byline"><strong>Jung-min Lee</strong>, Min-sung Kim. 18th International Conference on Future Information &amp; Communication Engineering, Sapporo, Japan. July 9, 2026, session AI-C, AI-27. Proceedings, vol. 17, no. 1, pp. 174–177.</p>
           <div class="detail-section">
             <h3>Research question</h3>
             <p>API-based language models do not expose their hidden states. We examined whether variation across repeated answers to a question can help identify which questions need external retrieval.</p>
@@ -155,13 +157,13 @@
           <span class="tldr"><span class="tldr-label">TL;DR</span>Preserving more information from movie-rating histories during compression improved Recall@20 from 0.2400 to 0.2950 on a Korean movie dataset.</span>
         </summary>
         <div class="details-body">
-          <p class="byline">Jungmin Lee, Daehan Ahn. Jungmin Lee: first author and oral presenter. 25th International Conference on Electronics, Information, and Communication, Macau, January 18–21, 2026. IEEE conference proceedings, pp. 1–3.</p>
+          <p class="byline"><strong>Jungmin Lee</strong>, Daehan Ahn. 25th International Conference on Electronics, Information, and Communication, Macau, January 18–21, 2026. IEEE conference proceedings, pp. 1–3.</p>
           <div class="detail-section"><h3>Research question</h3><p>Does better reconstruction of a user's preferred movies after compression lead to better recommendations of unseen movies? We studied the relationship between input reconstruction and recommendation ranking.</p></div>
           <div class="detail-section"><h3>Model</h3><p>We added U-shaped connections that pass information directly from each encoder layer to its corresponding decoder layer. Entropy regularization on the output distribution reduces excessive concentration of predicted probabilities on particular movies.</p></div>
           <div class="detail-section"><h3>Evaluation and results</h3><p>We examined reconstruction patterns using synthetic data and evaluated movie recommendation on KMRD-small. Ratings of 4 or higher were treated as positive interactions. For each user with at least 5 positive interactions, one movie was randomly held out for prediction. Compared with Multi-VAE, Recall@20 increased from 0.2400 to 0.2950 and NDCG@100 from 0.1742 to 0.1897—relative gains of 22.9% and 8.9%, respectively.</p></div>
           <div class="source-links"><a href="https://ieeexplore.ieee.org/document/11386433/">IEEE Xplore</a><a href="https://doi.org/10.1109/ICEIC69189.2026.11386433">DOI</a></div>
           <div class="figures multiple">
-            <figure><img src="assets/uvae.jpg" alt="Jungmin Lee presenting U-VAE at ICEIC 2026" loading="lazy"><figcaption>Jungmin Lee presenting U-VAE at ICEIC 2026</figcaption></figure>
+            <figure><img src="assets/uvae.jpg" alt="Jungmin Lee presenting U-VAE at ICEIC 2026" loading="lazy"><figcaption>Presenting U-VAE at ICEIC 2026</figcaption></figure>
             <figure><img src="assets/uvaefig.jpg" alt="U-VAE Figure 1: connections between corresponding encoder and decoder layers" loading="lazy"><figcaption>U-VAE Figure 1. Connections between corresponding encoder and decoder layers</figcaption></figure>
           </div>
         </div>
@@ -173,7 +175,7 @@
           <span class="tldr"><span class="tldr-label">TL;DR</span>Combining a representation of the previous 24 hours with the latest observation reduced mean squared error for 15-minute-ahead transformer oil-temperature forecasting from 37.90 to 26.35.</span>
         </summary>
         <div class="details-body">
-          <p class="byline">Dongjin Heo, Jungmin Lee, Daehan Ahn. Jungmin Lee: second author. 25th International Conference on Electronics, Information, and Communication, Macau, January 2026. IEEE conference proceedings; oral presentation session.</p>
+          <p class="byline">Dongjin Heo, <strong>Jungmin Lee</strong>, Daehan Ahn. 25th International Conference on Electronics, Information, and Communication, Macau, January 2026. IEEE conference proceedings; oral presentation session.</p>
           <div class="detail-section"><h3>Research question</h3><p>A model that reconstructs past time series well may still miss short-term temperature changes. We examined whether combining information compressed from the full sequence with the latest measurement improves prediction of the next temperature reading.</p></div>
           <div class="detail-section"><h3>Model</h3><p>The LSTM autoencoder's decoder reconstructs historical observations. A separate prediction head receives the concatenation of the encoder's latent vector and the final input. Training jointly minimizes reconstruction error and next-step prediction error.</p></div>
           <div class="detail-section"><h3>Results</h3><p>On ETTm1, 96 observations sampled at 15-minute intervals were used to predict transformer oil temperature one step ahead. Compared with the original LSTM autoencoder, mean squared error (MSE) decreased from 37.90 to 26.35, approximately 30.5%, and mean absolute error (MAE) decreased from 5.32 to 4.31, approximately 19.0%. The figure shows one segment of the test data.</p></div>
@@ -188,7 +190,7 @@
           <span class="tldr"><span class="tldr-label">TL;DR</span>Refining LLM-generated movie candidates using the ratings of users with similar preferences improved Recall@20 by 21.8% over LLM-only recommendation.</span>
         </summary>
         <div class="details-body">
-          <p class="byline">English title translated from <span lang="ko">「LLM과 협업필터링 모델을 활용한 개인 맞춤형 추천」</span>. Jungmin Lee, Daehan Ahn. Jungmin Lee: first author. 57th KIICE Spring Conference, Seogwipo, Jeju, May 2025. Conference proceedings, vol. 29, no. 1, pp. 715–718. Poster presentation; Outstanding Student Paper Award.</p>
+          <p class="byline"><strong>Jungmin Lee</strong>, Daehan Ahn. 57th KIICE Spring Conference, Seogwipo, Jeju, May 2025. Conference proceedings, vol. 29, no. 1, pp. 715–718. Poster presentation; Outstanding Student Paper Award.<br>Original title: <span lang="ko">LLM과 협업필터링 모델을 활용한 개인 맞춤형 추천</span>.</p>
           <div class="detail-section"><h3>Research question</h3><p>LLMs can generate recommendation candidates from limited information, but their rankings may not fully reflect the ratings of other users with similar preferences. We separated movie-candidate generation from candidate ranking.</p></div>
           <div class="detail-section"><h3>Method</h3><p>An LLM first generates movie candidates for each user. Pretrained autoencoder-based collaborative filtering then adjusts the candidate pool using the histories of similar users, and a lightweight ranking model produces the final recommendations.</p></div>
           <div class="detail-section"><h3>Evaluation and results</h3><p>We compared the method with an LLM-only baseline on MovieLens 100k. Recall@20, which measures how many relevant movies are included in the top 20 recommendations, improved by 21.8%. NDCG@20, which gives more weight to relevant movies ranked higher, improved by 19.0%. Both figures are relative improvements over the baseline.</p></div>
@@ -206,25 +208,25 @@
           <span class="tldr"><span class="tldr-label">TL;DR</span>I study how to estimate expected stock returns from pre-market news and determine portfolio weights while accounting for risk and transaction costs.</span>
         </summary>
         <div class="details-body">
-          <p class="byline">Jungmin Lee, Daehan Ahn. Jungmin Lee: first author; Daehan Ahn: corresponding author. November 2026.</p>
-          <div class="detail-section"><h3>Research question</h3><p>Even when an LLM labels two news items as positive, their expected returns and volatility may differ. This work estimates the direction and magnitude of price movements from news sentiment to determine which stocks to allocate to and at what weights.</p></div>
+          <p class="byline"><strong>Jungmin Lee</strong>, Daehan Ahn (corresponding author). November 2026.</p>
+          <div class="detail-section"><h3>Research question</h3><p>Even when an LLM labels two news items as positive, their expected returns and volatility may differ. We estimate the direction and magnitude of price movements from news sentiment to determine which stocks to allocate to and at what weights.</p></div>
           <div class="detail-section"><h3>Method</h3><p>Without additional training, we aggregate the log-probability difference between positive and negative responses from Llama-2-7B-Chat for each stock and trading day. Weekly isotonic regression calibrates news scores using only past trades whose returns are already known. Portfolio weights are based on expected returns divided by estimated variance; a trade is made only when the absolute expected return exceeds the 0.1% round-trip transaction cost.</p></div>
-          <div class="detail-section"><h3>Experiments</h3><p>The study covers 313 US trading days from October 2022 to December 2023 and 109,118 pre-market news headline–company pairs before filtering. In the backtest pooled across the target stocks, the annualized Sharpe ratio was 3.97 and maximum drawdown was 21.9%, with a 0.1% round-trip transaction cost.</p></div>
-          <div class="detail-section"><h3>Interpretation and limitations</h3><p>The first 10 months of evaluation overlap with the period covered by Llama-2-Chat's tuning data. Sentiment-based strategies weakened over the following 5 months. Short-borrow costs and market impact remain subjects for further evaluation.</p></div>
+          <div class="detail-section"><h3>Experiments</h3><p>We used 313 US trading days from October 2022 to December 2023 and 109,118 pre-market news headline–company pairs before filtering. In the backtest pooled across the target stocks, the annualized Sharpe ratio was 3.97 and maximum drawdown was 21.9%, with a 0.1% round-trip transaction cost.</p></div>
+          <div class="detail-section"><h3>Limitations</h3><p>The first 10 months of evaluation overlap with the period covered by Llama-2-Chat's tuning data. Sentiment-based strategies weakened over the following 5 months. We have yet to account for short-borrow costs and market impact.</p></div>
           <div class="figures"><figure><img src="assets/vanor-000.png" alt="VANOR Figure 1: calibrating news scores into expected returns and determining portfolio weights" loading="lazy"><figcaption>VANOR Figure 1. Calibrating news scores into expected returns and determining portfolio weights</figcaption></figure></div>
         </div>
       </details>
       <details id="care-handoff" class="entry">
         <summary>
           <span class="entry-title">Designing a Question-Driven LLM System for Efficient Information Review in Care-Facility Handoffs</span>
-          <span class="entry-meta">HCI Korea 2027 · Submitted to the poster track · Co-first author (manuscript)</span>
+          <span class="entry-meta">HCI Korea 2027 · Submitted to the poster track · Co-first author</span>
           <span class="tldr"><span class="tldr-label">TL;DR</span>Interviews with 3 care-facility staff informed an LLM system that asks resident-specific follow-up questions, organizes handoff records, and delivers relevant information to the next shift.</span>
         </summary>
         <div class="details-body">
-          <p class="byline">English title translated from <span lang="ko">「효율적 정보 확인을 위한 요양시설 인계 지원 질문 주도형 LLM 시스템 디자인 연구」</span>. Co-first authors: Jungmin Lee, Jaewon Choi, Dongjin Heo. Co-corresponding authors: Donghyun Ko, Dongsik Jo (as listed in the manuscript). Submitted to the HCI Korea 2027 poster track on November 27, 2026.</p>
+          <p class="byline"><strong>Jungmin Lee</strong>*, Jaewon Choi*, Dongjin Heo*, Donghyun Ko†, Dongsik Jo†. *Co-first authors; †Co-corresponding authors. Submitted to the HCI Korea 2027 poster track on November 27, 2026.<br>Original title: <span lang="ko">효율적 정보 확인을 위한 요양시설 인계 지원 질문 주도형 LLM 시스템 디자인 연구</span>.</p>
           <div class="detail-section"><h3>Problem in practice</h3><p>Staff who miss an oral handoff because of a shift change or a day off must look up the same information again. Interviews described calls to off-duty staff to locate medication and repeated communication of the same information over roughly three days until everyone was informed.</p></div>
           <div class="detail-section"><h3>Interviews and design requirements</h3><p>We conducted semi-structured interviews with two care workers and one staff member responsible for nursing duties at a single facility. Five requirements emerged: resident-specific questions and follow-ups, automatic recording of responses, prioritizing information about assigned residents, delivery before the next shift, and preservation of existing oral handoffs.</p></div>
-          <div class="detail-section"><h3>Prototype</h3><p>The outgoing worker answers resident-specific questions verbally, and an LLM organizes the responses. Once the worker reviews and confirms the record, the incoming worker receives a text message focused on their assigned residents before arriving. The work has reached the design and prototype stage; handoff duration and information omission rates still require field evaluation.</p></div>
+          <div class="detail-section"><h3>Prototype</h3><p>The outgoing worker answers resident-specific questions verbally, and an LLM organizes the responses. Once the worker reviews and confirms the record, the incoming worker receives a text message focused on their assigned residents before arriving. We developed the system design and prototype; handoff duration and information omission rates remain to be evaluated in the field.</p></div>
           <div class="source-links"><a href="https://conference.hcikorea.org/">Conference</a></div>
         </div>
       </details>
@@ -240,10 +242,10 @@
         <div class="details-body">
           <dl class="facts"><dt>Full competition</dt><dd>AI + SW total: 57 universities · 335 teams · 1,088 participants</dd><dt>Preliminary round</dt><dd>Qualified in 3rd place</dd><dt>Final round</dt><dd>2nd of 12 AI-track teams</dd><dt>Awarding body</dt><dd>President's Award, Institute of Information &amp; Communications Technology Planning &amp; Evaluation (IITP)</dd><dt>Team</dt><dd>Jaewon Choi and Jungmin Lee, University of Ulsan</dd></dl>
           <p>The 70,000 action records came from two session types: 64,975 records in one and 5,025 in the other. Action distributions differed by session type and programming language.</p>
-          <p>The team serialized session information, workspace state, recent dialogue, and the current request. Predictions from two mmBERT models trained with different seeds were combined with a gradient-boosted decision tree (GBDT). Actions incompatible with the language environment were excluded.</p>
-          <p>The evaluation metric, Macro-F1, gives equal weight to rare actions. We augmented data for minority actions that the model frequently confused and documented the data distributions and model architecture in the team poster.</p>
+          <p>We serialized session information, workspace state, recent dialogue, and the current request. We combined predictions from two mmBERT models trained with different seeds and a gradient-boosted decision tree (GBDT), then excluded actions incompatible with the language environment.</p>
+          <p>The evaluation metric, Macro-F1, gives equal weight to rare actions. We augmented data for minority actions that the model frequently confused and documented the data distributions and model architecture in our poster.</p>
           <div class="source-links"><a href="https://www.swuniv.kr/60/?bmode=view&amp;category=Z773nl3131&amp;idx=173013204">Final results</a><a href="https://www.swuniv.kr/60/?bmode=view&amp;category=Z773nl3131&amp;idx=172689030">Preliminary results</a><a href="https://dacon.io/competitions/official/236694/talkboard/417129">Team interview</a><a href="https://www.koreatech.ac.kr/gallery.es?act=view&amp;bid=0017&amp;list_no=53486&amp;mid=a10701010000">Overall participation</a></div>
-          <div class="figures multiple"><figure><img src="assets/agent-architecture.png" alt="Next-action prediction architecture from the team poster" loading="lazy"><figcaption>Next-action prediction architecture from the team poster</figcaption></figure><figure><img src="assets/digital1.jpg" alt="AI-track Top Excellence Award ceremony" loading="lazy"><figcaption>AI-track Top Excellence Award ceremony</figcaption></figure></div>
+          <div class="figures multiple"><figure><img src="assets/agent-architecture.png" alt="Next-action prediction architecture from our poster" loading="lazy"><figcaption>Next-action prediction architecture from our poster</figcaption></figure><figure><img src="assets/digital1.jpg" alt="AI-track Top Excellence Award ceremony" loading="lazy"><figcaption>AI-track Top Excellence Award ceremony</figcaption></figure></div>
         </div>
       </details>
       <details id="skku-ai-bias" class="entry">
@@ -255,14 +257,14 @@
           <dl class="facts"><dt>Entry</dt><dd>Individual · Jungmincon</dd><dt>Final award</dt><dd>Encouragement Award</dd><dt>Private leaderboard</dt><dd>3rd · Balanced accuracy: 0.9354759</dd></dl>
           <p>I supplied images and questions to a multimodal model and distinguished cases where the answer could be grounded in the image from cases requiring abstention. The approach used prompt design without additional model training.</p>
           <p>The private evaluation balanced accuracy was 0.9354759. After the competition, I released the prediction code and presentation explaining the approach.</p>
-          <div class="source-links"><a href="https://ranbiz.skku.edu/?idx=2511&amp;p=21&amp;viewMode=view">Organizer's competition report</a><a href="https://dacon.io/competitions/official/236722/codeshare/14095">Code &amp; presentation</a><a href="https://dacon.io/competitions/official/236722/talkboard/417023">Award recipient interview</a></div>
+          <div class="source-links"><a href="https://ranbiz.skku.edu/?idx=2511&amp;p=21&amp;viewMode=view">SKKU competition report</a><a href="https://dacon.io/competitions/official/236722/codeshare/14095">Code &amp; presentation · DACON</a><a href="https://dacon.io/competitions/official/236722/talkboard/417023">Interview · DACON</a></div>
           <div class="figures"><figure><img src="assets/bias2.jpg" alt="Encouragement Award ceremony at the Multimodal AI Bias Challenge" loading="lazy"><figcaption>Encouragement Award ceremony at the Multimodal AI Bias Challenge</figcaption></figure></div>
         </div>
       </details>
       <details id="usg-manufacturing" class="entry">
         <summary class="award-summary">
           <span><span class="award-result">Grand Prize</span><span class="award-rank">1st overall</span></span>
-          <span><span class="entry-title">USG AI &amp; Data Manufacturing Innovation Competition</span><span class="entry-meta">5th edition · 2024 competition · Award recorded in Jan 2025</span><span class="award-scope">Ulsan–Gyeongnam region · 940 combined points</span><span class="tldr"><span class="tldr-label">TL;DR</span>Our team earned 940 combined points across two tasks, including detecting anomalous time points in manufacturing-equipment data.</span></span>
+          <span><span class="entry-title">USG AI &amp; Data Manufacturing Innovation Competition</span><span class="entry-meta">5th edition · 2024 competition · Jan 2025 award</span><span class="award-scope">Ulsan–Gyeongnam region · 940 combined points</span><span class="tldr"><span class="tldr-label">TL;DR</span>Our team earned 940 combined points across two tasks, including detecting anomalous time points in manufacturing-equipment data.</span></span>
         </summary>
         <div class="details-body">
           <dl class="facts"><dt>Team</dt><dd>Ulsan University AI</dd><dt>Overall result</dt><dd>940 points · 1st place</dd><dt>Awarding body</dt><dd>President of Kyungnam University</dd><dt>Intermediate task</dt><dd>Unsupervised detection of anomalous process time points</dd></dl>
@@ -279,8 +281,8 @@
         <div class="details-body">
           <dl class="facts"><dt>Role</dt><dd>Team leader · Kkanpunggi</dd><dt>Award categories</dt><dd>1 Grand Prize · 3 Top Excellence Awards · 6 Excellence Awards</dd></dl>
           <p>The competition for undergraduate and graduate students attracted 272 teams and 706 participants from 75 universities nationwide. I led our team's work on forecasting wind power generation one day ahead using weather and environmental data.</p>
-          <p>The organizer allocated Top Excellence Awards to three teams. Kkanpunggi's official award category was Top Excellence.</p>
-          <div class="source-links"><a href="https://2025-bda-ewp-60hz-contest.webflow.io/">Task &amp; award categories</a><a href="https://www.newsis.com/view/NISX20250523_0003187917">Participation figures</a><a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">Personal activity record</a><a href="https://kr.linkedin.com/in/jungminlee8738">Award record</a></div>
+          <p>Our team received one of the three Top Excellence Awards.</p>
+          <div class="source-links"><a href="https://2025-bda-ewp-60hz-contest.webflow.io/">Competition website</a><a href="https://www.newsis.com/view/NISX20250523_0003187917">NEWSIS</a><a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">Notion</a><a href="https://kr.linkedin.com/in/jungminlee8738">LinkedIn</a></div>
         </div>
       </details>
       <details id="sapporo-hackathon" class="entry">
@@ -290,7 +292,7 @@
         </summary>
         <div class="details-body">
           <dl class="facts"><dt>Team</dt><dd>Let's Go! Sapporo · 5 students from 3 universities</dd><dt>Awarding body</dt><dd>Director, University of Ulsan SW-Centered University Project Group</dd></dl>
-          <p>The exchange program ran in Sapporo, Japan, from July 5 to 11, 2026. It combined a hackathon using local data, data-analysis training, and ICFICE sessions. Our team comprised three University of Ulsan students and one student each from Kyungnam University and Inje University.</p>
+          <p>I took part in an exchange program in Sapporo, Japan, from July 5 to 11, 2026, combining a hackathon using local data, data-analysis training, and ICFICE sessions. Our team comprised three University of Ulsan students and one student each from Kyungnam University and Inje University.</p>
           <p>We received the Grand Prize from the director of the University of Ulsan SW-Centered University Project Group on July 6, 2026.</p>
           <div class="source-links"><a href="https://kusw.kyungnam.ac.kr/bbs/board.php?bo_table=notice&amp;wr_id=161">Exchange program</a></div>
           <div class="figures"><figure><img src="assets/sapporo1.jpg" alt="Award ceremony at the Sapporo exchange-program hackathon" loading="lazy"><figcaption>Award ceremony at the Sapporo exchange-program hackathon</figcaption></figure></div>
@@ -304,18 +306,18 @@
         <div class="details-body">
           <dl class="facts"><dt>Award</dt><dd>Bronze Award · Robot Newspaper President's Award</dd><dt>Award allocation</dt><dd>4 Bronze Awards</dd><dt>Venue</dt><dd>Korea Maritime &amp; Ocean University, Busan</dd></dl>
           <p>The task was to combine computer vision with robot navigation and control to build an autonomous waste-sorting robot. The society allowed two teams per member university, with two or three students per team.</p>
-          <div class="source-links"><a href="https://kiice.org/conference/2025kiice/static/471">Conference competition notice</a><a href="https://www.linkedin.com/in/jungminlee8738">Award record</a></div>
+          <div class="source-links"><a href="https://kiice.org/conference/2025kiice/static/471">KIICE competition notice</a><a href="https://www.linkedin.com/in/jungminlee8738">LinkedIn</a></div>
         </div>
       </details>
       <details id="capstone-paper" class="entry">
         <summary class="award-summary">
           <span><span class="award-result">Best Paper Award</span></span>
-          <span><span class="entry-title">School of ICT Convergence Capstone Design Competition</span><span class="entry-meta">Jun–Jul 2026 · University competition</span><span class="award-scope">University of Ulsan · 1 Best Paper Award recipient</span><span class="tldr"><span class="tldr-label">TL;DR</span>I received the Best Paper Award among the two paper-category award recipients announced by the School of ICT Convergence.</span></span>
+          <span><span class="entry-title">School of ICT Convergence Capstone Design Competition</span><span class="entry-meta">Jun–Jul 2026 · University competition</span><span class="award-scope">University of Ulsan · 1 Best Paper Award recipient</span><span class="tldr"><span class="tldr-label">TL;DR</span>My paper received the Best Paper Award in the School of ICT Convergence Capstone Design Competition.</span></span>
         </summary>
         <div class="details-body">
           <dl class="facts"><dt>Category</dt><dd>Paper</dd><dt>Results announced</dt><dd>Jun 29, 2026</dd><dt>Certificate awarded</dt><dd>Jul 14, 2026 · Director, University of Ulsan SW-Centered University Project Group</dd><dt>Paper-category awards</dt><dd>1 Best Paper · 1 Outstanding Paper</dd></dl>
-          <p>The school announced separate results for the paper and presentation categories. I also participated in the presentation category and was named among the paper-category award recipients.</p>
-          <div class="source-links"><a href="https://cicweb.ulsan.ac.kr/cicweb/1024?action=view&amp;no=279203">University award announcement</a></div>
+          <p>I entered both the paper and presentation categories and received the Best Paper Award in the paper category.</p>
+          <div class="source-links"><a href="https://cicweb.ulsan.ac.kr/cicweb/1024?action=view&amp;no=279203">University announcement</a></div>
         </div>
       </details>
       <details id="capstone-award" class="entry">
@@ -336,8 +338,7 @@
         </summary>
         <div class="details-body">
           <dl class="facts"><dt>University</dt><dd>University of Ulsan</dd><dt>Award date</dt><dd>December 2025</dd></dl>
-          <p>The Grand Prize and its date are recorded on my public professional profile.</p>
-          <div class="source-links"><a href="https://www.linkedin.com/in/jungminlee8738">Award record</a></div>
+          <div class="source-links"><a href="https://www.linkedin.com/in/jungminlee8738">LinkedIn</a></div>
         </div>
       </details>
       <details id="public-data-ai" class="entry">
@@ -347,8 +348,7 @@
         </summary>
         <div class="details-body">
           <dl class="facts"><dt>Theme</dt><dd>Practical problem-solving with public big data and AI</dd><dt>Award date</dt><dd>June 2025</dd></dl>
-          <p>I participated in the university competition on using public data to solve problems. The organizer's event video and my personal activity record are linked below.</p>
-          <div class="source-links"><a href="https://www.youtube.com/watch?v=D71QcXUNtVM">Organizer's event video</a><a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">Personal activity record</a></div>
+          <div class="source-links"><a href="https://www.youtube.com/watch?v=D71QcXUNtVM">Event video · YouTube</a><a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">Notion</a></div>
         </div>
       </details>
       <details id="programming-contest" class="entry">
@@ -357,9 +357,9 @@
           <span><span class="entry-title">School of IT Convergence Programming Competition</span><span class="entry-meta">Jun 2025 · University competition</span><span class="award-scope">University of Ulsan · 3 students awarded 3rd place in the category</span><span class="tldr"><span class="tldr-label">TL;DR</span>I placed 3rd in the third-year category of the school's programming competition, which awarded students separately by year.</span></span>
         </summary>
         <div class="details-body">
-          <dl class="facts"><dt>Category</dt><dd>Third-year students</dd><dt>University results</dt><dd>3 students awarded 3rd place</dd></dl>
-          <p>Participants were awarded by academic year rather than ranked in a single overall group. The university's third-year results listed three students, including me, in 3rd place.</p>
-          <div class="source-links"><a href="https://ai.ulsan.ac.kr/ai/1105?action=view&amp;no=266356">University award announcement</a></div>
+          <dl class="facts"><dt>Category</dt><dd>Third-year students</dd><dt>Third-place awards</dt><dd>3 recipients in the category</dd></dl>
+          <p>I received one of the three third-place awards in the third-year category.</p>
+          <div class="source-links"><a href="https://ai.ulsan.ac.kr/ai/1105?action=view&amp;no=266356">University announcement</a></div>
         </div>
       </details>
     </section>
@@ -375,7 +375,7 @@
         <div class="details-body">
           <div class="detail-section"><h3>Problem and survey</h3><p>With a paper planner, changes in tutoring schedules require students to redistribute the remaining textbook pages manually. Of 116 survey responses from middle and high school students, 74 reported an unfinished plan within the previous four weeks. Of those 74, 41 described rescheduling as burdensome.</p></div>
           <div class="detail-section"><h3>Prototype</h3><p>The prototype takes exam dates by subject, textbook page ranges, and daily available study time. Students record the material they completed and the time spent. Completed pages are preserved, and only the remaining material is redistributed. If the remaining time before a deadline is insufficient, the material that cannot fit is shown separately.</p></div>
-          <div class="detail-section"><h3>Evaluation scope</h3><p>I implemented a rule-based planner in a React and TypeScript web app. After at least three completed records for the same subject and study type, the median observed duration is used to adjust future time estimates. The survey responses establish the problem context; learning outcomes still require further evaluation.</p></div>
+          <div class="detail-section"><h3>Implementation and evaluation</h3><p>I implemented a rule-based planner in a React and TypeScript web app. After at least three completed records for the same subject and study type, the median observed duration is used to adjust future time estimates. The survey helped me understand students' planning difficulties; I have not yet evaluated the app's effect on learning outcomes.</p></div>
           <div class="source-links"><a href="https://www.modoo.or.kr/member/%EB%8C%80%ED%95%99%EA%B5%904%ED%95%99%EB%85%84%EC%9D%B4%EC%A0%95%EB%AF%BC">Planew introduction · Modoo Startup (Korean · login required)</a></div>
         </div>
       </details>
@@ -386,9 +386,9 @@
           <span class="tldr"><span class="tldr-label">TL;DR</span>I developed AI models and analyzed data for a team project exploring flowering time with 10 years of vegetation and weather data from the Americas.</span>
         </summary>
         <div class="details-body">
-          <div class="detail-section"><h3>Data</h3><p>The team repository organizes data from North and South America for 2015–2024 in two-year intervals. Observation-site latitude and longitude, year and month were used to align variables such as vegetation index (NDVI), temperature, and precipitation with flowering-related labels.</p></div>
-          <div class="detail-section"><h3>Role and deliverable</h3><p>I handled AI development and data analysis for flowering-time prediction. The team's web interface collects observations near a location selected on a 3D globe and visualizes monthly changes in vegetation index and temperature as time-series charts.</p></div>
-          <div class="source-links"><a href="https://github.com/Haewooo/Mangae">Team repository</a><a href="https://github.com/Haewooo/Mangae/tree/main/data/GEE_Exports_Americas">Public observation data</a><a href="https://github.com/Haewooo/Mangae/blob/main/frontend/src/components/HistoricalChart.tsx">Time-series visualization</a></div>
+          <div class="detail-section"><h3>Data</h3><p>We organized data from North and South America for 2015–2024 in two-year intervals. We used observation-site latitude and longitude, year and month to align variables such as vegetation index (NDVI), temperature, and precipitation with flowering-related labels.</p></div>
+          <div class="detail-section"><h3>My contribution</h3><p>I handled AI development and data analysis for flowering-time prediction. Our web interface collects observations near a location selected on a 3D globe and visualizes monthly changes in vegetation index and temperature as time-series charts.</p></div>
+          <div class="source-links"><a href="https://github.com/Haewooo/Mangae">GitHub</a><a href="https://github.com/Haewooo/Mangae/tree/main/data/GEE_Exports_Americas">Observation data · GitHub</a><a href="https://github.com/Haewooo/Mangae/blob/main/frontend/src/components/HistoricalChart.tsx">Visualization code · GitHub</a></div>
         </div>
       </details>
       <details id="deepint-leadership" class="entry">
@@ -400,7 +400,7 @@
         <div class="details-body">
           <div class="detail-section"><h3>Leadership</h3><p>I planned regular study groups and academic presentations to help members learn foundational programming and machine learning together. Club activities also include algorithm practice, peer mentoring, and team projects based on shared interests.</p></div>
           <div class="detail-section"><h3>Project development</h3><p>Alongside club management, I led the Today's Movie Recommendation project in autumn 2024 and developed a recommender system with other members.</p></div>
-          <div class="source-links"><a href="https://ai.ulsan.ac.kr/ai/5990">Official DeepInt introduction</a></div>
+          <div class="source-links"><a href="https://ai.ulsan.ac.kr/ai/5990">DeepInt · University of Ulsan</a></div>
         </div>
       </details>
       <details id="dlab-instructor" class="entry">
@@ -411,7 +411,7 @@
         </summary>
         <div class="details-body">
           <div class="detail-section"><h3>Teaching</h3><p>I taught Python and advanced algorithms at D.LAB Coding Academy in Ulsan, along with data analysis and machine learning. My teaching appointment ran from January to December 2025.</p></div>
-          <div class="source-links"><a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">Courses &amp; employment period</a></div>
+          <div class="source-links"><a href="https://lee-jungmin.notion.site/e14924a72ff449cc8c40ebbff77a485f">Notion</a></div>
         </div>
       </details>
     </section>
